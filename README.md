@@ -45,9 +45,8 @@ the sidebar footer; the capture predates that move.*
 
 ## Requirements
 
-- **DSH 0.2.x** (0.2.1 and 0.2.2 lines) with the web profile. Tested with
-  `0.2.2-rc.1`; the package declares
-  `engines.dsh = ">=0.2.1-0 <0.3.0-0"`.
+- **DSH 0.4.0-alpha.1** with the web profile; the package declares
+  `engines.dsh = "^0.4.0-alpha.1"`.
 - Node.js `^22.19.0 || >=24.0.0` (the DSH requirement).
 - Browser notification permission for the DSH site, only if you want the
   down/up notifications.
@@ -84,7 +83,7 @@ public `summary/active` feed, and the local summary route: [ARCHITECTURE.md](ARC
 
 ## Compatibility
 
-- DSH **0.2.x** (0.2.1 and 0.2.2 lines), enforced by `engines.dsh`.
+- DSH **0.4.0-alpha.1** range, enforced by `engines.dsh`.
 - The browser side is a classic script injected into the DSH index page, the same
   pattern as `dsh-balance`; no React patch. The chip sits in its own 32px row
   above Settings; the `[data-slot="sidebar.footer.action"]` row is left to Cordis.

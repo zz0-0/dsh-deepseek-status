@@ -32,8 +32,8 @@ chip 的右边；悬停或点击会打开一个独立弹层，使用余额插件
 
 ## 环境要求
 
-- **DSH 0.2.x**（0.2.1 与 0.2.2 线），并启用 Web profile。已在 `0.2.2-rc.1`
-  上测试；包内声明 `engines.dsh = ">=0.2.1-0 <0.3.0-0"`。
+- **DSH 0.4.0-alpha.1**，并启用 Web profile；包内声明
+  `engines.dsh = "^0.4.0-alpha.1"`。
 - Node.js `^22.19.0 || >=24.0.0`（DSH 的要求）。
 - 如需中断/恢复通知，需要为 DSH 站点授予浏览器通知权限。
 
@@ -67,7 +67,7 @@ summary 路由见 [ARCHITECTURE.md](ARCHITECTURE.md)。
 
 ## 兼容性
 
-- 支持 **DSH 0.2.x**（0.2.1 与 0.2.2 线），由 `engines.dsh` 强制。
+- 支持 **DSH 0.4.0-alpha.1** 范围，由 `engines.dsh` 强制。
 - 浏览器侧是注入到 DSH 首页的普通脚本，与 `dsh-balance` 同一模式；不修改 React。
   chip 挂在 shell 的 `[data-slot="sidebar.footer.action"]` 行里，不再是浮层。
 - 状态页后端属于第三方公开服务页；解析器保持防御性。
